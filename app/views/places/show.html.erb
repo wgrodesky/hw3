@@ -1,0 +1,14 @@
+<a href="/places">Back to all places</a>
+
+<h1><%= @place.name %></h1>
+
+<a href="/places/<%= @place.id %>/entries/new">Log a new entry</a>
+
+<ul>
+  <% @entries.each do |entry| %>
+    <li>
+      <strong><%= entry.title %></strong> (<%= entry.occurred_on %>)<br>
+      <%= entry.description %>
+    </li>
+  <% end %>
+</ul>
