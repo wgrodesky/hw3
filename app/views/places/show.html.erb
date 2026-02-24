@@ -2,8 +2,6 @@
 
 <h1><%= @place.name %></h1>
 
-<a href="/places/<%= @place.id %>/entries/new">Log a new entry</a>
-
 <ul>
   <% @entries.each do |entry| %>
     <li>
@@ -12,3 +10,6 @@
     </li>
   <% end %>
 </ul>
+
+
+<a href="/places/<%= @place.id %>/entries/new">Log a new entry</a>
